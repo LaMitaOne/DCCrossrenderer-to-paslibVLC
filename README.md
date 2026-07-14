@@ -5,7 +5,10 @@ A try to get dccrossrenderer connected to paslibvlc...not working fully (maybe s
 
 # InternalCrossfadingFilter
 
-Just a quick experiment I played around with...
+Just a quick experiment I played around with...    
+
+[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/LaMitaOne/DCCrossrenderer-to-paslibVLC)
+   
 
 **Goal:**  
 Hook the DCCrossrenderer / DSP-worx crossfading logic directly to PasLibVLC without any ActiveX/COM   
